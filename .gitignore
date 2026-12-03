@@ -14,9 +14,12 @@ __pycache__/
 
 # Banco de Dados & Arquivos Temporários
 instance/
+backups/
 *.db
 *.sqlite
 *.sqlite3
+*.dump
+*.sql.gz
 apps/static/images/blog/uploads/
 .~*
 ~$*
